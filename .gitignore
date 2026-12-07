@@ -1,0 +1,18 @@
+# Dependencias (se instalan en Vercel con npm install)
+node_modules
+
+# Resultado de la compilación (Vercel lo genera en cada despliegue)
+dist
+
+# Archivos locales de Vercel
+.vercel
+
+# Variables de entorno y secretos
+.env
+.env.*
+!.env.example
+
+# Archivos del sistema y registros
+.DS_Store
+*.log
+npm-debug.log*
