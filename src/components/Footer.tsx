@@ -78,11 +78,11 @@ export function Footer() {
             <ul className="mt-5 space-y-4">
               <li>
                 <a
-                  href="mailto:hola@devmedia.cl"
+                  href="mailto:creacioneswebcarlos@gmail.com"
                   className="flex items-center gap-3 text-sm text-mist/75 transition-colors hover:text-turq"
                 >
                   <Mail className="h-4 w-4 shrink-0 text-turq" />
-                  hola@devmedia.cl
+                  creacioneswebcarlos@gmail.com
                 </a>
               </li>
               <li>
