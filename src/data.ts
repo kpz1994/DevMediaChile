@@ -12,6 +12,11 @@ import charlesJuarezShot from "./assets/portfolio/charles-juarez.webp";
 import bobbysCanShot from "./assets/portfolio/bobbys-can.webp";
 import aishaMasajesShot from "./assets/portfolio/aisha-masajes.webp";
 import viaSafeShot from "./assets/portfolio/via-safe.webp";
+import plasticosMaryMob from "./assets/portfolio/plasticos-mary-mob.webp";
+import charlesJuarezMob from "./assets/portfolio/charles-juarez-mob.webp";
+import bobbysCanMob from "./assets/portfolio/bobbys-can-mob.webp";
+import aishaMasajesMob from "./assets/portfolio/aisha-masajes-mob.webp";
+import viaSafeMob from "./assets/portfolio/via-safe-mob.webp";
 
 /* ---------------------------------- Tipos --------------------------------- */
 
@@ -40,6 +45,8 @@ export interface Project {
   tags: string[];
   /** Captura real de la portada del sitio (guardada en el proyecto) */
   image: string;
+  /** Captura real de la versión móvil */
+  mobile?: string;
 }
 
 export interface Plan {
@@ -165,6 +172,7 @@ export const projects: Project[] = [
       "Catálogo en línea para un distribuidor de empaques y desechables: buscador de productos, categorías de plástico, plumavit, cartón, aluminio y papelería, precios por unidad y ofertas del mes.",
     tags: ["Catálogo", "Pedidos online", "SEO"],
     image: plasticosMaryShot,
+    mobile: plasticosMaryMob,
   },
   {
     name: "Charles Juárez",
@@ -175,6 +183,7 @@ export const projects: Project[] = [
       "Sitio corporativo para una empresa de arriendo de grúas pluma y maquinaria pesada de la Región de Coquimbo, fundada en 2001: áreas de maestranza, transporte y arriendo, galería de trabajos y contacto directo.",
     tags: ["Corporativo", "Galería", "Contacto"],
     image: charlesJuarezShot,
+    mobile: charlesJuarezMob,
   },
   {
     name: "Bobby's Can",
@@ -185,6 +194,7 @@ export const projects: Project[] = [
       "Tienda en línea para una tienda especializada de mascotas de Coquimbo: alimentos, snacks, accesorios e higiene para perros y gatos, promociones del mes y carrito de compras.",
     tags: ["E-commerce", "Carrito", "Promociones"],
     image: bobbysCanShot,
+    mobile: bobbysCanMob,
   },
   {
     name: "Aisha Masajes",
@@ -195,16 +205,18 @@ export const projects: Project[] = [
       "Centro de masajes terapéuticos y relajantes en Santiago: catálogo de tratamientos con precios, paquetes especiales, atención a domicilio y reserva de horas en línea.",
     tags: ["Reservas", "Servicios", "Precios"],
     image: aishaMasajesShot,
+    mobile: aishaMasajesMob,
   },
   {
     name: "Vía Safe",
     url: "https://via-safe.com",
     domain: "via-safe.com",
-    category: "Producto digital · Landing",
+    category: "Plataforma digital · Automotriz",
     description:
-      "Landing de producto para un llavero con tecnología NFC y QR que muestra los documentos vehiculares al instante durante una fiscalización: plan anual, demo interactiva y creación de cuenta.",
-    tags: ["Landing", "Producto", "Registro"],
+      "Documentos vehiculares digitales para fiscalización en Chile: un llavero NFC con código QR que muestra al instante el permiso de circulación, SOAP, revisión técnica y padrón, sin apps ni contraseñas.",
+    tags: ["NFC / QR", "Suscripción", "Landing"],
     image: viaSafeShot,
+    mobile: viaSafeMob,
   },
 ];
 
