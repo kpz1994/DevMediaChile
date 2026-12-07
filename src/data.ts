@@ -10,6 +10,7 @@ import {
 import plasticosMaryShot from "./assets/portfolio/plasticos-mary.webp";
 import charlesJuarezShot from "./assets/portfolio/charles-juarez.webp";
 import bobbysCanShot from "./assets/portfolio/bobbys-can.webp";
+import aishaMasajesShot from "./assets/portfolio/aisha-masajes.webp";
 
 /* ---------------------------------- Tipos --------------------------------- */
 
@@ -183,6 +184,16 @@ export const projects: Project[] = [
       "Tienda en línea para una tienda especializada de mascotas de Coquimbo: alimentos, snacks, accesorios e higiene para perros y gatos, promociones del mes y carrito de compras.",
     tags: ["E-commerce", "Carrito", "Promociones"],
     image: bobbysCanShot,
+  },
+  {
+    name: "Aisha Masajes",
+    url: "https://masajesaisha.readdy.co",
+    domain: "masajesaisha.readdy.co",
+    category: "Sitio de servicios · Bienestar",
+    description:
+      "Centro de masajes terapéuticos y relajantes en Santiago: catálogo de tratamientos con precios, paquetes especiales, atención a domicilio y reserva de horas en línea.",
+    tags: ["Reservas", "Servicios", "Precios"],
+    image: aishaMasajesShot,
   },
 ];
 

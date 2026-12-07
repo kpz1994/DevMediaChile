@@ -410,7 +410,7 @@ const intents: Intent[] = [
       "mi proyecto",
     ],
     reply: {
-      text: `Puedes contactarnos así:\n\n• **WhatsApp / Teléfono:** +56 9 6695 2909 — [[${WHATSAPP}|Abrir WhatsApp]]\n• **Email:** creacioneswebcarlos@gmail.com\n• **Formulario de cotización por correo:** [[/contacto|Ir a contacto]]\n\nRespondemos en menos de 24 horas.`,
+      text: `Puedes contactarnos así:\n\n• **WhatsApp / Teléfono:** +56 9 6695 2909 — [[${WHATSAPP}|Abrir WhatsApp]]\n• **Email:** creacioneswebcarlos@gmail.com\n• **Formulario:** [[/contacto|Ir a contacto]]\n\nRespondemos en menos de 24 horas.`,
       chips: ["Precios", "Servicios"],
     },
   },

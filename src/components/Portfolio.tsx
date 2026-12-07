@@ -25,16 +25,15 @@ export function Portfolio() {
           description="Capturas reales de sitios que diseñamos y desarrollamos para clientes de distintas industrias en Chile. Cada proyecto se construye a medida: sin plantillas genéricas ni atajos."
         />
 
-        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        {/* Filas con flex para que la última siempre quede centrada,
+            sea cual sea la cantidad de proyectos */}
+        <div className="flex flex-wrap justify-center gap-6">
           {projects.map((project, index) => (
             <Reveal
               key={project.name}
               delay={index * 0.12}
-              className={`${index === 1 ? "lg:translate-y-10" : ""} ${
-                // En tablet (2 columnas) una última tarjeta impar se centra
-                projects.length % 2 === 1 && index === projects.length - 1
-                  ? "md:max-lg:col-span-2 md:max-lg:mx-auto md:max-lg:w-[calc(50%-0.75rem)]"
-                  : ""
+              className={`h-full w-full md:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)] ${
+                index === 1 ? "lg:translate-y-10" : ""
               }`}
             >
               <article className="group flex h-full flex-col overflow-clip rounded-3xl border border-line bg-card transition-all duration-500 hover:-translate-y-2 hover:border-turq/40 hover:shadow-[0_30px_80px_-30px_rgba(11,155,194,0.35)]">

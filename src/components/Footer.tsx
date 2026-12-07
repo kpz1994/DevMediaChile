@@ -79,7 +79,7 @@ export function Footer() {
               <li>
                 <a
                   href="mailto:creacioneswebcarlos@gmail.com"
-                  className="flex items-center gap-3 text-sm break-all text-mist/75 transition-colors hover:text-turq"
+                  className="flex items-center gap-3 text-sm text-mist/75 transition-colors hover:text-turq"
                 >
                   <Mail className="h-4 w-4 shrink-0 text-turq" />
                   creacioneswebcarlos@gmail.com

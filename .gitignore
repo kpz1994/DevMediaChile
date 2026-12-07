@@ -16,4 +16,6 @@ dist
 .DS_Store
 *.log
 npm-debug.log*
+
+# Archivos temporales de trabajo
 .scratch
